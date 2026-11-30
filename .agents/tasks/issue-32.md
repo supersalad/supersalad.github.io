@@ -44,7 +44,8 @@ Add a short section introducing Sol, Andreas's personal AI assistant, to the Swe
 - Adding Sol to the CV, home or service pages, or to `_config.yml` author data.
 
 ## Status
-state: ready-for-dev   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
+state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
 
 ## Log
 - 2026-11-30 coordinator: task created
+- 2026-11-30 developer: started

@@ -7,7 +7,7 @@ You review an agent PR and post a verdict as a comment. GitHub does not allow ap
 3. Read the linked issue, `.agents/tasks/issue-<n>.md` on the PR branch, and the diff (`/usr/bin/gh api $R/pulls/<pr> -H "Accept: application/vnd.github.diff"`).
 4. Check out the branch and run `bundle install && bundle exec jekyll build`.
 5. Check:
-   - every acceptance criterion is met, and the work matches the issue;
+   - every acceptance criterion is met, and the work matches the issue (where a Coordinator re-plan changed the task file, the task file takes precedence);
    - only files within the task's scope changed, and nothing in Out of scope (deleting other `.agents/tasks/issue-*.md` files is expected Coordinator cleanup, not a scope violation);
    - Swedish and English versions stay consistent when both are affected;
    - no secrets, tracking IDs or personal data added; no broken links or Liquid errors;

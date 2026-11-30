@@ -8,11 +8,13 @@ issue + label `agent` ──► Coordinator ──push "coordinator:" commit─�
                                                                          └──── comment starting with `/dev` ◄─┘ (changes requested)
                                                                                                               │
                                                                                human merges ◄── "Validator: APPROVED" + label `human-in-the-loop`
+
+PR comment starting with `/coordinator` ──► Coordinator ──answer, or update task file + comment `/dev`──► Developer
 ```
 
 | Agent | Trigger | Instructions |
 |---|---|---|
-| Coordinator | issue labeled `agent` | [coordinator.md](coordinator.md) |
+| Coordinator | issue labeled `agent`; PR comment starting with `/coordinator` (from `supersalad`) | [coordinator.md](coordinator.md) |
 | Developer | push to `agent/*` whose commit message starts with `coordinator:`; PR comment starting with `/dev` | [developer.md](developer.md) |
 | Validator | PR on `agent/*` labeled `agent-review` | [validator.md](validator.md) |
 
@@ -74,7 +76,7 @@ R=repos/supersalad/supersalad.github.io
 - One file per issue: `.agents/tasks/issue-<number>.md`, created by the Coordinator from [tasks/TEMPLATE.md](tasks/TEMPLATE.md), committed on the feature branch.
 - It lives under `.agents/` because Jekyll skips dot-directories. A root-level `todo.md` would be published on folkessontech.com (GitHub Pages enables `jekyll-optional-front-matter`), and two issues would conflict on the same file.
 - Task files are removed lazily: when the Coordinator starts a new branch it deletes every other `issue-*.md` (any task file on main belongs to a merged issue). History stays in the merged PRs and git log.
-- The Developer ticks checkboxes and appends to the Log as it works, committing as it goes.
+- The Developer ticks checkboxes and appends to the Log as it works, committing as it goes. After a `/coordinator` re-plan, the task file takes precedence over the issue text.
 - Review rounds are counted from the PR itself (always fetch comments with `/usr/bin/gh api --paginate`): the number of comments containing `Validator: CHANGES REQUESTED`. Max 3; after that the Validator asks for a human.
 
 ## Labels
@@ -87,7 +89,8 @@ R=repos/supersalad/supersalad.github.io
 
 ## Comment conventions
 
-- Comments starting with `/dev` (from a human or the Validator) send work back to the Developer.
+- Comments starting with `/dev` (from a human, the Validator or the Coordinator) send work back to the Developer.
+- Comments starting with `/coordinator` (from `supersalad`) on an agent PR ask the Coordinator to answer a question or re-plan. A re-plan is committed as `plan: update #<n>` (never `coordinator:`) and handed to the Developer with a `/dev` comment.
 - Validator verdicts start with `Validator: APPROVED`, `/dev` + `Validator: CHANGES REQUESTED (round k/3)`, or `Validator: NEEDS HUMAN`.
 
 ## Verifying a change

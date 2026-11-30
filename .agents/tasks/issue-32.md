@@ -32,7 +32,7 @@ Add a short section introducing Sol, Andreas's personal AI assistant, to the Swe
 - [ ] Both contact pages are checked in a browser at desktop (~1280px) and mobile (~375px) widths; result recorded in the Log.
 
 ## Plan
-- [ ] Download the portrait from the issue attachment URL. Crop to a square around the face, resize to 192x192 and save as WebP (e.g. Pillow or `cwebp`, quality ~80). Commit as `assets/images/sol_circle.webp`.
+- [x] Download the portrait from the issue attachment URL. Crop to a square around the face, resize to 192x192 and save as WebP (e.g. Pillow or `cwebp`, quality ~80). Commit as `assets/images/sol_circle.webp`.
 - [x] Add a small CSS block to `assets/stylesheets/main.scss`, e.g. `.assistant-intro { display: flex; align-items: center; gap: 1em; }` and `.assistant-intro img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }`. Keep the look consistent with the theme (no custom colors or borders needed).
 - [x] Append the Sol block to the end of `contact.md` as HTML (kramdown does not parse Markdown inside HTML blocks, so write the link as `<a href="mailto:sol@folkessontech.com">`), with the Swedish copy and alt text.
 - [x] Do the same in `en/contact.md` with the English copy and alt text.
@@ -52,3 +52,4 @@ state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | b
 - 2026-11-30 developer: added .assistant-intro CSS (done before the image step while waiting for network access to the attachment host)
 - 2026-11-30 developer: added Sol block to contact.md
 - 2026-11-30 developer: added Sol block to en/contact.md
+- 2026-11-30 developer: added assets/images/sol_circle.webp (192x192, 4.5 KB, square face crop of the issue attachment, WebP q80)

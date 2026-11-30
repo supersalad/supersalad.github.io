@@ -44,7 +44,7 @@ Add a short section introducing Sol, Andreas's personal AI assistant, to the Swe
 - Adding Sol to the CV, home or service pages, or to `_config.yml` author data.
 
 ## Status
-state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
+state: in-review   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
 
 ## Log
 - 2026-11-30 coordinator: task created
@@ -54,3 +54,4 @@ state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | b
 - 2026-11-30 developer: added Sol block to en/contact.md
 - 2026-11-30 developer: added assets/images/sol_circle.webp (192x192, 4.5 KB, square face crop of the issue attachment, WebP q80)
 - 2026-11-30 developer: jekyll build --strict_front_matter OK; htmlproofer _site --disable-external --no-enforce-https passed (local html-proofer 4.4, Ruby 3.0 here; CI uses 5.x). Headless Chrome screenshots of /contact/ and /en/contact/ at 1280px and 375px: circular portrait left of text, no horizontal overflow, text readable.
+- 2026-11-30 developer: opened PR #33

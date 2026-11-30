@@ -7,7 +7,7 @@ navigation_title: Svenska
 image: /assets/images/banner_home.webp
 
 actions:
-  - label: Boka ett kostnadsfritt samtal
+  - label: Ta kontakt
     icon: calendar
     url: /contact
 
@@ -15,14 +15,16 @@ actions:
 
 ## 👋 Hej, jag heter Andreas
 
-Jag hjälper team att växa och lyckas genom moderna **DevOps-** och **agila arbetssätt**. Jag tror att riktigt bra system skapas i miljöer med **högt förtroende**, **genomtänkt systemdesign** och en kultur av **ständigt lärande** – både i teamet och på organisationsnivå.
+Jag hjälper företag att bygga bättre mjukvara och få mer gjort med sina utvecklingsteam.
 
-Med gedigen erfarenhet inom **systemutveckling**, **cloud** och **systemarkitektur** hjälper jag företag att fatta kloka beslut om sin tekniska riktning. Det kan handla om att:
+Med närmare 30 års erfarenhet av systemutveckling arbetar jag både praktiskt med kod och arkitektur och med att utveckla teamens arbetssätt.
 
-* Leda **molnbaserade omställningar**
-* Designa **skalbara arkitekturer**
-* Coacha team i **DevOps-kultur**
+Jag kan hjälpa er med:
 
-Mitt fokus ligger alltid på att överbrygga klyftan mellan **affärsmål** och **tekniskt genomförande**.
+* **Systemutveckling och arkitektur** – framför allt .NET och Azure.
+* **Modernisering** – vidareutveckla befintliga system och minska teknisk skuld.
+* **Utvecklingsteam och AI** – förbättra leveransflöden, DevOps och användningen av AI i utvecklingsarbetet.
 
-Jag trivs bäst där **innovation och effektivitet** går hand i hand. Genom att kombinera praktiskt teknikarbete med strategisk rådgivning hjälper jag team att leverera lösningar av hög kvalitet – snabbt, tydligt och med fokus på det som verkligen gör skillnad.
+Jag arbetar praktiskt med AI-assistenter som ChatGPT och autonoma utvecklingsagenter som Devin, och utvecklar arbetssätt där människor och AI samarbetar från idé till färdig kod, med mänsklig granskning och kontroll.
+
+Min styrka är kombinationen av teknik och förståelse för hur människor och organisationer fungerar. Målet är inte bara bättre kod, utan bättre resultat för verksamheten.

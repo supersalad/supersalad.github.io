@@ -17,3 +17,8 @@ andreas@folkessontech.com
 
 ### LinkedIn
 [Andreas on LinkedIn](https://www.linkedin.com/in/folkesson-andreas/)
+
+<div class="assistant-intro">
+  <img src="/assets/images/sol_circle.webp" alt="Portrait of Sol, my personal AI assistant" width="96" height="96" loading="lazy">
+  <p>Alternatively, you can contact my personal AI assistant, Sol, at <a href="mailto:sol@folkessontech.com">sol@folkessontech.com</a>. She'll be happy to help with questions about my services and potential collaborations.</p>
+</div>

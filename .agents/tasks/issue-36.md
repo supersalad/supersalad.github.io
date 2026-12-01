@@ -39,7 +39,8 @@ Replace the current human-portrait image for Sol (`assets/images/sol_circle.webp
 - Generating a new image or adding duplicate image assets.
 
 ## Status
-state: ready-for-dev   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
+state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
 
 ## Log
 - 2026-12-01 coordinator: task created
+- 2026-12-01 dev: started work

@@ -39,10 +39,11 @@ Replace the current human-portrait image for Sol (`assets/images/sol_circle.webp
 - Generating a new image or adding duplicate image assets.
 
 ## Status
-state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
+state: blocked   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
 
 ## Log
 - 2026-12-01 coordinator: task created
 - 2026-12-01 dev: started work
 - 2026-12-01 dev: updated Sol alt text in contact.md (done before the image step while waiting for network access to the attachment host)
 - 2026-12-01 dev: updated Sol alt text in en/contact.md
+- 2026-12-01 dev: blocked — the approved avatar (github.com/user-attachments/... → github-production-user-asset-6210df.s3.amazonaws.com) cannot be downloaded: host not on the session network allowlist; access was requested but not granted. Image step, verification and PR are pending. Alt text changes are done.

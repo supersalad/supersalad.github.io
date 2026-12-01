@@ -27,7 +27,7 @@ Replace the current human-portrait image for Sol (`assets/images/sol_circle.webp
 - [ ] Both `/contact/` and `/en/contact/` are checked in a browser at desktop (~1280px) and mobile (~375px) widths to verify the robot avatar renders cleanly in the circular frame; result recorded in the Log.
 
 ## Plan
-- [ ] Download the approved robot avatar from `https://github.com/user-attachments/assets/ff46d832-a3c2-4b58-866a-a67ab2e23de5`, inspect its framing, resize (and crop only if needed for circular framing) to 192x192 px, and save as WebP (quality ~80) overwriting `assets/images/sol_circle.webp`.
+- [x] Download the approved robot avatar from `https://github.com/user-attachments/assets/ff46d832-a3c2-4b58-866a-a67ab2e23de5`, inspect its framing, resize (and crop only if needed for circular framing) to 192x192 px, and save as WebP (quality ~80) overwriting `assets/images/sol_circle.webp`.
 - [x] Update the `alt` attribute of the Sol `<img>` in `contact.md` to `Robotavatar för Sol, min personliga AI-assistent`.
 - [x] Update the `alt` attribute of the Sol `<img>` in `en/contact.md` to `Robot avatar of Sol, my personal AI assistant`.
 - [ ] Run `bundle exec jekyll build --strict_front_matter` and `htmlproofer _site --disable-external --no-enforce-https`, and visually check `/contact/` and `/en/contact/` at desktop and mobile widths.
@@ -39,7 +39,7 @@ Replace the current human-portrait image for Sol (`assets/images/sol_circle.webp
 - Generating a new image or adding duplicate image assets.
 
 ## Status
-state: blocked   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
+state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
 
 ## Log
 - 2026-12-01 coordinator: task created
@@ -47,3 +47,4 @@ state: blocked   <!-- ready-for-dev | in-progress | in-review | approved | block
 - 2026-12-01 dev: updated Sol alt text in contact.md (done before the image step while waiting for network access to the attachment host)
 - 2026-12-01 dev: updated Sol alt text in en/contact.md
 - 2026-12-01 dev: blocked — the approved avatar (github.com/user-attachments/... → github-production-user-asset-6210df.s3.amazonaws.com) cannot be downloaded: host not on the session network allowlist; access was requested but not granted. Image step, verification and PR are pending. Alt text changes are done.
+- 2026-12-01 dev: network access granted; downloaded the approved avatar (1254x1254 PNG, robot already centered in a circle), trimmed 24 px per side to drop the white corner fringe, resized to 192x192 and saved as WebP q80 over assets/images/sol_circle.webp (4.5 KB)

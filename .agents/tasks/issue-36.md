@@ -39,7 +39,7 @@ Replace the current human-portrait image for Sol (`assets/images/sol_circle.webp
 - Generating a new image or adding duplicate image assets.
 
 ## Status
-state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
+state: in-review   <!-- ready-for-dev | in-progress | in-review | approved | blocked -->
 
 ## Log
 - 2026-12-01 coordinator: task created
@@ -49,3 +49,4 @@ state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | b
 - 2026-12-01 dev: blocked — the approved avatar (github.com/user-attachments/... → github-production-user-asset-6210df.s3.amazonaws.com) cannot be downloaded: host not on the session network allowlist; access was requested but not granted. Image step, verification and PR are pending. Alt text changes are done.
 - 2026-12-01 dev: network access granted; downloaded the approved avatar (1254x1254 PNG, robot already centered in a circle), trimmed 24 px per side to drop the white corner fringe, resized to 192x192 and saved as WebP q80 over assets/images/sol_circle.webp (4.5 KB)
 - 2026-12-01 dev: verified — `bundle exec jekyll build --strict_front_matter` OK; `htmlproofer _site --disable-external --no-enforce-https` OK (locally html-proofer 4.4, since 5.x needs Ruby >= 3.1; CI runs 5.x); /contact/ and /en/contact/ checked in headless Chrome at 1280px and 375px: robot avatar renders centered and clean in the 96px circle, no white fringe, alt texts correct
+- 2026-12-01 dev: opened PR #37

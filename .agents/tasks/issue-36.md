@@ -18,19 +18,19 @@ Replace the current human-portrait image for Sol (`assets/images/sol_circle.webp
   - English (`en/contact.md`): `Robot avatar of Sol, my personal AI assistant`
 
 ## Acceptance criteria
-- [ ] `assets/images/sol_circle.webp` is replaced with a 192x192 px WebP (at most 30 KB) derived from `https://github.com/user-attachments/assets/ff46d832-a3c2-4b58-866a-a67ab2e23de5`, centered so the robot avatar frames cleanly inside the circular crop.
-- [ ] No other image files are added or modified; both `contact.md` and `en/contact.md` continue to reference `/assets/images/sol_circle.webp` with `width="96" height="96" loading="lazy"`.
-- [ ] `contact.md` updates only the Sol `<img>` `alt` attribute to `Robotavatar för Sol, min personliga AI-assistent`; `en/contact.md` updates only the Sol `<img>` `alt` attribute to `Robot avatar of Sol, my personal AI assistant`.
-- [ ] Layout and styling in `assets/stylesheets/main.scss` and all surrounding copy, links, and front matter on `contact.md` and `en/contact.md` remain unchanged.
-- [ ] No changes outside `assets/images/sol_circle.webp`, `contact.md`, `en/contact.md`, and this task file.
-- [ ] `bundle exec jekyll build --strict_front_matter` succeeds and `htmlproofer _site --disable-external --no-enforce-https` passes.
-- [ ] Both `/contact/` and `/en/contact/` are checked in a browser at desktop (~1280px) and mobile (~375px) widths to verify the robot avatar renders cleanly in the circular frame; result recorded in the Log.
+- [x] `assets/images/sol_circle.webp` is replaced with a 192x192 px WebP (at most 30 KB) derived from `https://github.com/user-attachments/assets/ff46d832-a3c2-4b58-866a-a67ab2e23de5`, centered so the robot avatar frames cleanly inside the circular crop.
+- [x] No other image files are added or modified; both `contact.md` and `en/contact.md` continue to reference `/assets/images/sol_circle.webp` with `width="96" height="96" loading="lazy"`.
+- [x] `contact.md` updates only the Sol `<img>` `alt` attribute to `Robotavatar för Sol, min personliga AI-assistent`; `en/contact.md` updates only the Sol `<img>` `alt` attribute to `Robot avatar of Sol, my personal AI assistant`.
+- [x] Layout and styling in `assets/stylesheets/main.scss` and all surrounding copy, links, and front matter on `contact.md` and `en/contact.md` remain unchanged.
+- [x] No changes outside `assets/images/sol_circle.webp`, `contact.md`, `en/contact.md`, and this task file.
+- [x] `bundle exec jekyll build --strict_front_matter` succeeds and `htmlproofer _site --disable-external --no-enforce-https` passes.
+- [x] Both `/contact/` and `/en/contact/` are checked in a browser at desktop (~1280px) and mobile (~375px) widths to verify the robot avatar renders cleanly in the circular frame; result recorded in the Log.
 
 ## Plan
 - [x] Download the approved robot avatar from `https://github.com/user-attachments/assets/ff46d832-a3c2-4b58-866a-a67ab2e23de5`, inspect its framing, resize (and crop only if needed for circular framing) to 192x192 px, and save as WebP (quality ~80) overwriting `assets/images/sol_circle.webp`.
 - [x] Update the `alt` attribute of the Sol `<img>` in `contact.md` to `Robotavatar för Sol, min personliga AI-assistent`.
 - [x] Update the `alt` attribute of the Sol `<img>` in `en/contact.md` to `Robot avatar of Sol, my personal AI assistant`.
-- [ ] Run `bundle exec jekyll build --strict_front_matter` and `htmlproofer _site --disable-external --no-enforce-https`, and visually check `/contact/` and `/en/contact/` at desktop and mobile widths.
+- [x] Run `bundle exec jekyll build --strict_front_matter` and `htmlproofer _site --disable-external --no-enforce-https`, and visually check `/contact/` and `/en/contact/` at desktop and mobile widths.
 
 ## Out of scope
 - Adding Sol to `index.md`, `en/index.md`, service pages, CV, or `_config.yml`.
@@ -48,3 +48,4 @@ state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | b
 - 2026-12-01 dev: updated Sol alt text in en/contact.md
 - 2026-12-01 dev: blocked — the approved avatar (github.com/user-attachments/... → github-production-user-asset-6210df.s3.amazonaws.com) cannot be downloaded: host not on the session network allowlist; access was requested but not granted. Image step, verification and PR are pending. Alt text changes are done.
 - 2026-12-01 dev: network access granted; downloaded the approved avatar (1254x1254 PNG, robot already centered in a circle), trimmed 24 px per side to drop the white corner fringe, resized to 192x192 and saved as WebP q80 over assets/images/sol_circle.webp (4.5 KB)
+- 2026-12-01 dev: verified — `bundle exec jekyll build --strict_front_matter` OK; `htmlproofer _site --disable-external --no-enforce-https` OK (locally html-proofer 4.4, since 5.x needs Ruby >= 3.1; CI runs 5.x); /contact/ and /en/contact/ checked in headless Chrome at 1280px and 375px: robot avatar renders centered and clean in the 96px circle, no white fringe, alt texts correct

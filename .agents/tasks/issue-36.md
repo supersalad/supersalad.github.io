@@ -28,7 +28,7 @@ Replace the current human-portrait image for Sol (`assets/images/sol_circle.webp
 
 ## Plan
 - [ ] Download the approved robot avatar from `https://github.com/user-attachments/assets/ff46d832-a3c2-4b58-866a-a67ab2e23de5`, inspect its framing, resize (and crop only if needed for circular framing) to 192x192 px, and save as WebP (quality ~80) overwriting `assets/images/sol_circle.webp`.
-- [ ] Update the `alt` attribute of the Sol `<img>` in `contact.md` to `Robotavatar för Sol, min personliga AI-assistent`.
+- [x] Update the `alt` attribute of the Sol `<img>` in `contact.md` to `Robotavatar för Sol, min personliga AI-assistent`.
 - [ ] Update the `alt` attribute of the Sol `<img>` in `en/contact.md` to `Robot avatar of Sol, my personal AI assistant`.
 - [ ] Run `bundle exec jekyll build --strict_front_matter` and `htmlproofer _site --disable-external --no-enforce-https`, and visually check `/contact/` and `/en/contact/` at desktop and mobile widths.
 
@@ -44,3 +44,4 @@ state: in-progress   <!-- ready-for-dev | in-progress | in-review | approved | b
 ## Log
 - 2026-12-01 coordinator: task created
 - 2026-12-01 dev: started work
+- 2026-12-01 dev: updated Sol alt text in contact.md (done before the image step while waiting for network access to the attachment host)

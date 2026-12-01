@@ -109,3 +109,23 @@ fieldset { margin: 0 2px; padding: 0.35em 0.625em 0.75em; border: 0px; }
     border: 1px solid #0d4d01;
     border-radius: 0.25rem;
 }
+
+.assistant-intro {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-top: 2em;
+
+  img {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  p {
+    margin: 0;
+    min-width: 0;
+  }
+}
